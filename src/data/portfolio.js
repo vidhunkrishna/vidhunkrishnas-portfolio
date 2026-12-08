@@ -24,7 +24,7 @@ export const QUICK_STATS = [
   { value: "C++", label: "Problem Solving & DSA" },
   { value: "FULL-STACK", label: "Development & Systems" },
   { value: "8.3 / 10", label: "CGPA Academic Record" },
-  { value: "3", label: "Developer Internships" }
+  { value: "4", label: "Developer Internships" }
 ];
 
 export const ABOUT_CONTENT = {
@@ -121,18 +121,44 @@ export const SKILLS_DATA = {
     { name: "Computer Networks" }
   ]
 };
+export const DODGE_GAME_GITHUB =
+  "https://github.com/vidhunkrishna/DODGE_GAME_FULLSTACK";
 
-// Repository URLs (editable constants as specified)
-export const DODGE_GAME_GITHUB = "https://github.com/vidhunkrishna";
-export const TUTOR_APPLICATION_GITHUB = "https://github.com/vidhunkrishna";
-export const CAR_VIEWER_GITHUB = "https://github.com/vidhunkrishna";
+export const TUTOR_APPLICATION_GITHUB =
+  "https://github.com/vidhunkrishna/Tutor_Application_System";
+
+export const CAR_VIEWER_GITHUB =
+  "https://github.com/vidhunkrishna/Carfandom";
+
+export const HOTEL_SEAT_BOOKING_GITHUB =
+  "https://github.com/vidhunkrishna/Hotel_Seat_Booking_App";
 
 export const PROJECTS = [
+  {
+    id: "hotel-seat-booking",
+    title: "Hotel Seat Booking System",
+    category: "MERN Stack Reservation Platform",
+    description:
+      "A full-stack restaurant table reservation platform featuring real-time availability checks, MongoDB transactions and reservation locks, JWT authentication with refresh token rotation, Razorpay payment verification, QR check-in, and role-based administration with booking and revenue analytics.",
+    tags: [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT",
+      "Razorpay",
+      "Docker"
+    ],
+    liveUrl: "https://hotel-seat-booking-app.vercel.app/",
+    githubUrl: HOTEL_SEAT_BOOKING_GITHUB,
+    featured: true
+  },
   {
     id: "dodge-game",
     title: "Dodge Game",
     category: "Full-Stack 2D Game",
-    description: "A full-stack 2D survival game built with React, HTML5 Canvas, Spring Boot and PostgreSQL. It includes multiple difficulty levels, dynamic difficulty progression, power-ups, obstacles, authentication, player statistics and an online leaderboard.",
+    description:
+      "A full-stack 2D survival game built with React, HTML5 Canvas, Spring Boot and PostgreSQL. It includes multiple difficulty levels, dynamic difficulty progression, power-ups, obstacles, authentication, player statistics and an online leaderboard.",
     tags: ["React", "HTML5 Canvas", "Spring Boot", "PostgreSQL"],
     liveUrl: "https://dodge-game-fullstack.vercel.app/",
     githubUrl: DODGE_GAME_GITHUB,
@@ -142,9 +168,17 @@ export const PROJECTS = [
     id: "tutor-application",
     title: "Tutor Application System",
     category: "Full-Stack Platform",
-    description: "A full-stack tutor application platform for managing tutor profiles, applications and related information.",
-    tags: ["React", "Spring Boot", "REST API", "Database"],
-    liveUrl: null, // NOT deployed yet
+    description:
+      "A full-stack tutor application platform for managing tutor profiles, qualifications, document records and application submissions. Includes JWT authentication, role-based dashboards, application approval and rejection workflows, and REST APIs backed by MySQL.",
+    tags: [
+      "React",
+      "Spring Boot",
+      "MySQL",
+      "JWT",
+      "Spring Security",
+      "REST API"
+    ],
+    liveUrl: null,
     githubUrl: TUTOR_APPLICATION_GITHUB,
     featured: true
   },
@@ -152,15 +186,31 @@ export const PROJECTS = [
     id: "car-viewer",
     title: "Car Viewer Web Application",
     category: "Frontend Web Application",
-    description: "A responsive React application for browsing cars using reusable components and responsive layouts.",
+    description:
+      "A responsive React application for browsing cars using reusable components and responsive layouts.",
     tags: ["React", "Tailwind CSS", "JavaScript", "Responsive Design"],
     liveUrl: "https://carfandom.vercel.app/",
     githubUrl: CAR_VIEWER_GITHUB,
     featured: true
   }
 ];
-
 export const EXPERIENCES = [
+  {
+    id: "nexvra-solutions",
+    company: "Nexvra Solutions",
+    role: "Web Development Intern",
+    period: "October 11 – November 10, 2026",
+    location: "Marthandam, Tamil Nadu",
+    description: "Completed a one-month internship in Web Development, gaining practical experience through assigned projects while developing problem-solving, teamwork, communication and professional software development skills."
+  },
+  {
+    id: "xyzon-innovations",
+    company: "Xyzon Innovations Pvt Ltd",
+    role: "React Frontend Intern",
+    period: "May 28, 2026 – August 28, 2026",
+    location: "Virtual | Grade A Certificate",
+    description: "React frontend internship focused on building frontend interfaces and working with React-based development."
+  },
   {
     id: "knite-infotech",
     company: "KNITE INFOTECH",
@@ -180,14 +230,6 @@ export const EXPERIENCES = [
     period: "May – June 2026",
     location: "Internship",
     description: "Worked on responsive frontend interfaces using HTML, CSS and JavaScript, focusing on reusable UI development, semantic markup, consistent styling and responsive layouts."
-  },
-  {
-    id: "xyzon-innovations",
-    company: "Xyzon Innovations Pvt Ltd",
-    role: "React Frontend Intern",
-    period: "May 28, 2026 – August 28, 2026",
-    location: "Virtual | Grade A Certificate",
-    description: "React frontend internship focused on building frontend interfaces and working with React-based development."
   }
 ];
 
