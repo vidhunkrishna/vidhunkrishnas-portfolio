@@ -179,7 +179,20 @@ export const PROJECTS = [
       "REST API"
     ],
     liveUrl: null,
+    inDevelopment: false,
     githubUrl: TUTOR_APPLICATION_GITHUB,
+    featured: true
+  },
+  {
+    id: "ai-rock-paper-scissors",
+    title: "AI Rock Paper Scissors",
+    category: "AI & Computer Vision",
+    description:
+      "An interactive AI-powered Rock Paper Scissors game currently under development. The project aims to use real-time webcam input, hand landmark detection and gesture recognition to allow users to compete against a computer opponent using natural hand gestures.",
+    tags: ["Python", "OpenCV", "MediaPipe", "Computer Vision"],
+    liveUrl: null,
+    githubUrl: null,
+    inDevelopment: true,
     featured: true
   },
   {

@@ -14,7 +14,7 @@ export default function Projects() {
   return (
     <section id="projects" className="py-24 bg-[#09090d] border-t border-neutral-800/80 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/30 text-orange-400 font-mono-code text-xs font-semibold tracking-wider mb-4">
@@ -46,7 +46,7 @@ export default function Projects() {
                   <div className="relative aspect-[16/9] bg-gradient-to-br from-neutral-900 via-neutral-950 to-neutral-900 p-6 flex flex-col justify-between border-b border-neutral-800/80 overflow-hidden">
                     {/* Background Pattern Accent */}
                     <div className="absolute inset-0 bg-[radial-gradient(#f97316_1px,transparent_1px)] [background-size:16px_16px] opacity-10 group-hover:opacity-20 transition-opacity" />
-                    
+
                     {/* Top Tag & Icon */}
                     <div className="relative z-10 flex items-center justify-between">
                       <span className="px-3 py-1 rounded-full bg-neutral-900/90 border border-neutral-700 text-orange-400 font-mono-code text-[11px] font-semibold">
@@ -112,11 +112,11 @@ export default function Projects() {
                       <ExternalLink className="w-3.5 h-3.5" />
                       Live Demo
                     </a>
-                  ) : (
+                  ) : project.inDevelopment !== false ? (
                     <span className="flex-1 text-center py-2.5 px-3 rounded-xl bg-neutral-900/40 border border-neutral-800/50 text-neutral-500 text-[11px] font-mono-code">
                       In Development
                     </span>
-                  )}
+                  ) : null}
                 </div>
 
               </motion.div>
