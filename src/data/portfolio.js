@@ -14,7 +14,7 @@ export const PERSONAL_INFO = {
   resumeUrl: "#resume", // Clicking triggers resume download/modal
   socials: {
     github: "https://github.com/vidhunkrishna",
-    linkedin: "https://www.linkedin.com/in/vidhun-krishna-b20a48325/",
+    linkedin: "https://www.linkedin.com/in/vidhun-krishna-s-b20a48325/",
     leetcode: "https://leetcode.com/u/jdHyOpae0h/",
     email: "mailto:vidhunkrishna903@gmail.com"
   }
